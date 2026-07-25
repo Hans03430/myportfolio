@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Personal Portfolio — Your Name</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Personal portfolio showcasing projects and contact information.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="branding">
+        <h1 class="name">Your Name</h1>
+        <p class="tagline">Full-stack developer • Problem solver • Open-source enthusiast</p>
+      </div>
+      <nav class="main-nav" id="mainNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-list">
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="hero container">
+      <div class="hero-content">
+        <h2>Hi, I'm Your Name</h2>
+        <p class="lead">I build modern web applications with a focus on performance, accessibility, and delightful user experiences. I enjoy working across the stack — from pixel-perfect UIs to resilient backend systems.</p>
+        <p>Currently open to freelance and full-time opportunities. Below are a few selected projects — click any card to learn more.</p>
+        <a class="cta" href="#contact">Get in touch</a>
+      </div>
+      <div class="hero-art">
+        <!-- Decorative illustration could go here -->
+        <div class="avatar">YN</div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h2 class="section-title">Selected Projects</h2>
+      <p class="section-sub">A selection of recent work: front-end apps, small tools, and demos.</p>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="card" data-title="WeatherDash" data-description="A progressive web app that shows local weather, forecasts and uses service workers for offline support." data-tags="PWA,API,JS">
+          <div class="card-media">🌤️</div>
+          <div class="card-body">
+            <h3 class="card-title">WeatherDash</h3>
+            <p class="card-excerpt">Progressive weather dashboard with caching and graceful offline UX.</p>
+          </div>
+          <div class="card-actions">
+            <button class="btn view-project">View</button>
+            <a class="link" href="#" aria-label="Open project repository">Repo</a>
+          </div>
+        </article>
+
+        <article class="card" data-title="TaskFlow" data-description="A lightweight task manager with drag-and-drop lists, real-time sync demo, and accessible keyboard controls." data-tags="React,Realtime,Accessibility">
+          <div class="card-media">✅</div>
+          <div class="card-body">
+            <h3 class="card-title">TaskFlow</h3>
+            <p class="card-excerpt">Organize tasks with an accessible and keyboard-first UI.</p>
+          </div>
+          <div class="card-actions">
+            <button class="btn view-project">View</button>
+            <a class="link" href="#">Live</a>
+          </div>
+        </article>
+
+        <article class="card" data-title="ChartLab" data-description="Interactive data visualizations built with canvas/SVG and an emphasis on performance for large datasets." data-tags="D3,Canvas,Perf">
+          <div class="card-media">📈</div>
+          <div class="card-body">
+            <h3 class="card-title">ChartLab</h3>
+            <p class="card-excerpt">Fast, beautiful charts that handle big data sets with ease.</p>
+          </div>
+          <div class="card-actions">
+            <button class="btn view-project">View</button>
+            <a class="link" href="#">Demo</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-sub">Interested in working together? Send a message or email directly at <a href="mailto:your.email@example.com">your.email@example.com</a>.</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Say hello..." required></textarea>
+        </div>
+        <div class="form-row form-actions">
+          <button type="submit" class="btn primary">Send Message</button>
+          <div id="formStatus" class="form-status" aria-live="polite"></div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name. Built with ❤️ and JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Modal for project details -->
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+      <p class="modal-tags" id="modalTags"></p>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
